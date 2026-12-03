@@ -113,19 +113,19 @@ I bring a unique blend of UI/UX empathy and robust technical discipline to Full-
   </picture>
 </div>
 
-<!--### 📊 GitHub Analytics
+### 📊 GitHub Analytics
 
 <div align="center">
-  <!-- Key Statistics and Streak
+  <!-- Key Statistics and Streak -->
     <img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=muge-yilmaz&theme=ayu-mirage&hide_border=true&background=6991B5&ring=B4EBE9&fire=8E4162&currStreakNum=EFF3EC&sideNums=EFF3EC&currStreakLabel=B4EBE9&sideLabels=B4EBE9&dates=EFF3EC"/>
   <!--  <img height="165" src="https://github-readme-stats.vercel.app/api?username=muge-yilmaz&show_icons=true&hide_border=true&bg_color=6991B5&title_color=B4EBE9&text_color=EFF3EC&icon_color=B4EBE9&v=1" alt="Stats" /> 
 </div>
-  <br> -->
-
+  <br> 
+<!--
   <div align="center">
   <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=muge-yilmaz&bg_color=00000000&color=6991B5&line=6991B5&point=c9d1d9&area=true&hide_border=true" alt="activity graph"/>
 </div>
-    <br>
+    <br>-->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=6991B5&customColorList=6,11,20&height=180&section=footer&desc=Thank+you+for+visiting+my+profile!+Let's+build+something+extraordinary+together+%F0%9F%9A%80&textBg=false&fontColor=122C34&descSize=16&descAlign=50&descAlignY=70" width="100%" alt="Footer Capsule" style="margin-top: -85px;" />
 </div>
